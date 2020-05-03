@@ -53,6 +53,9 @@ Rebuild the room state from ? and doing ?, required if ?
 ### `room state space rebuild <room>`
 Rebuild harder. It will also ? and possibly ?.
 
+### `room state space <room> <event_type>`
+Show the state of a given event_type-state of a room, like `m.room.name`.
+
 ### `room members <room>`
 Show members of a room according to the server.
 
