@@ -141,5 +141,5 @@ Quick redact command. The user_id defaults to `@ircd:your.host` which is only us
 public rooms you must give the user with permission to redact.
 
 Some examples:
-`redact !dns:your.host well-known.matrix.server some.host` - drop record from the well-known cache.
-`redact !dns:your.host ircd.net.dns.rrs.AAAA some.host` - drop ip6 record from the DNS cache.
+- `redact !dns:your.host well-known.matrix.server some.host` - drop record from the well-known cache.
+- `redact !dns:your.host ircd.net.dns.rrs.AAAA some.host` - drop ip6 record from the DNS cache.
