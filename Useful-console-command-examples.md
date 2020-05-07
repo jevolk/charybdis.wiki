@@ -129,7 +129,11 @@ Information on a database (`events`, `media`).
 Show database columns (and their size).
 
 ### `db compact <db> <table>`
-Call a *RocksDB* compaction on <db> (`events` or `media`) <table> (like `_room_head`).
+Call a *RocksDB* compaction on *db* (`events` or `media`) *table* (like `_room_head`).
+
+### `db cache events *`
+Majority of the memory usage is db cache. This command shows the memory usage of the db cache. If you use two stars (`**`) you get the details. 
+You can tailor the "Capacity" by configuring like `conf ircd.m.dbs.content.cache.size`.
 
 ***
 
