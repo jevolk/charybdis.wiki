@@ -153,3 +153,12 @@ public rooms you must give the user with permission to redact.
 Some examples:
 - `redact !dns:your.host well-known.matrix.server some.host` - drop record from the well-known cache.
 - `redact !dns:your.host ircd.net.dns.rrs.AAAA some.host` - drop ip6 record from the DNS cache.
+
+***
+
+## mod
+
+### `mod reload <module>`
+This is useful when you want to restart a module without `die`ing the whole server. Like, when you update `webbapp` you out to
+* `mod reload web_root`
+since The Construct have cached the webapp files.
