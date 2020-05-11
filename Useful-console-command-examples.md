@@ -4,6 +4,17 @@ You can use the console (*CTRL-C*) or the *!control:SERVERNAME* room. Riot is su
 
 Most of these commands are only interesting throughout the betatesting, like unscrewing room or server states, or examining what's going on. 
 
+## Table of Contents
+1. [rooom](#room)
+2. [rooms](#rooms)
+3. [conf](#conf)
+4. [log](#log)
+5. [fed](#fed)
+6. [db](#db)
+7. [user](#user)
+8. [redact](#redact)
+9. [mod](#mod)
+
 ## MXID-as-command
 A Matrix-ID itself is recognized as a command for convenience.
 
@@ -27,6 +38,7 @@ Room aliases are resolved to a `room_id` throughout all console commands. In thi
 
 ***
 
+<a name=room/>
 ## room
 <room> can be
 * room_id (`!kjkjkjljlkjkljlk:example.com`)
@@ -71,7 +83,7 @@ Show events only ? to ?. The first number is ? and the second is ?.
 ### `room purge <room>`
 Remove room data from server [will be backfilled if needed]. May be needed to remove <s>histerical</s> historical rooms causing trouble.
 
-
+<a name="rooms"/>
 ## rooms
 
 ### `rooms head reset remote_joined_only`
@@ -79,6 +91,7 @@ Mass reset room heads of remote rooms
 
 ***
 
+<a name="conf"/>
 ## conf
 Configuration and settings.
 
@@ -90,6 +103,7 @@ Show all differences between your current configuration and the defaults.
 
 ***
 
+<a name="log"/>
 ## log
 Log level and facility control.
 
@@ -112,6 +126,7 @@ Note: `log unmask` with no arguments *unmutes all* facilities.
 
 ***
 
+<a name="fed"/>
 ## fed        
 Federation related.
 
@@ -120,6 +135,7 @@ Re-fetch room states through federation
 
 ***
 
+<a name="db"/>
 ## db
 
 ### `db`
@@ -140,6 +156,7 @@ You can tailor the "Capacity" by configuring like `conf ircd.m.dbs.content.cache
 
 ***
 
+<a name="user"/>
 ## user
 
 ### `user room_tags <mxid>`
@@ -147,6 +164,7 @@ Show room tags of an user. (Supposedly.)
 
 ***
 
+<a name="redact"/>
 ## redact
 
 ### `redact <event_id> [user_id]` or `redact <room> <type> <state_key> [user_id]`
@@ -159,6 +177,7 @@ Some examples:
 
 ***
 
+<a name="mod"/>
 ## mod
 
 ### `mod reload <module>`
