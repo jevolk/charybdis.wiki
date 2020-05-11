@@ -105,6 +105,9 @@ Note: `log mask` with no arguments *mutes all* facilities.
 
 ### `log unmask [facility] [...]`
 Mutes all facilities listed (affects console only). All other facilities will be enabled.
+
+Example: `log unmask m.presence m.typing m.receipt`
+
 Note: `log unmask` with no arguments *unmutes all* facilities.
 
 ***
