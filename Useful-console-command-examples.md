@@ -42,8 +42,8 @@ Room aliases are resolved to a `room_id` throughout all console commands. In thi
 
 ## room
 <room> can be
-* room_id (`!kjkjkjljlkjkljlk:example.com`)
-* alias (`#alias:example.com`)
+* room_id (`!AAAANTUiY1fBZ230:zemos.net`)
+* alias (`#construct:zemos.net`)
 
 ### `room events <room>`
 lookup room events
